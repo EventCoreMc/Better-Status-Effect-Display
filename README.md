@@ -1,2 +1,2 @@
-# Better-Status-Effect-Display
-Removes the old status effect screen and display and replaces it with a better and more effective display.
+## Better Status Effect Display
+Normal Bedrock Edition opens a separate screen to show your status effects. This native mod removes that screen and shows your effects on the HUD instead, with a timer next to each one. You can see what is active and how long it lasts without leaving the game view.
